@@ -1,14 +1,16 @@
-###API
+##API
 
-###iOS App
+###MTiM proxy
 
-###Bluetooth
+##iOS App
+
+##Bluetooth
 
 * [BLE Session](BLE Session)
 
-###Firmware
+##Firmware
 
-###Hardware
+##Hardware
 
 * [JTAG](jtag)
 * [UART](uart)
