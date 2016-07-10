@@ -1,6 +1,6 @@
 ###API
 
-###Mobile App
+###iOS App
 
 ###Bluetooth
 
