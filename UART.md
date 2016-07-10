@@ -16,3 +16,4 @@ Solder wires the the pads labeled in the above picture. While the pads are very 
 
 ## UART settings
 
+Baud 115200, 8 Bit, No parity
