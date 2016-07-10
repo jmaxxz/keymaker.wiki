@@ -1,7 +1,7 @@
-##API
+###API
 
-##Mobile App
+###Mobile App
 
-##Bluetooth
+###Bluetooth
 
-##Hardware
+###Hardware
