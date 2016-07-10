@@ -5,10 +5,10 @@
 
 ###MTiM proxy
 
-* [Usage](mitm/usage)
-* [Stealth](mitm/stealth)
-* [Make Admin](mitm/make_admin)
-* [Loading Firmware](mitm/firmware)
+* [Usage](mitm_usage)
+* [Stealth](mitm_stealth)
+* [Make Admin](mitm_make_admin)
+* [Loading Firmware](mitm_firmware)
 
 ##iOS App
 
@@ -25,6 +25,6 @@
 
 ##Hardware
 
-* [General](hardware/general)
+* [General](hardware_general)
 * [JTAG](jtag)
 * [UART](uart)
