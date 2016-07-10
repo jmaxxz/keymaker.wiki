@@ -4,12 +4,11 @@
 
 ###Bluetooth
 
-[BLE Session](BLE Session)
+* [BLE Session](BLE Session)
 
 ###Firmware
 
 ###Hardware
 
-[JTAG](jtag)
-
-[UART](uart)
+* [JTAG](jtag)
+* [UART](uart)
