@@ -31,3 +31,14 @@ With the wires attached connect your j-link debugger in the following way
 | TCK  | TCK              |
 | GND  | RTCK             |
 | GND  | GND              |
+
+## Extracting firmware
+
+Directions go here
+
+
+At this point we have a complete copy of the MCUs flash memory. In order to have a copy of only the firmware I recommend truncating the file to the first 79968 bytes. If your lock had the factory firmware (version 788113bb) these first 79968 bytes will have a SHA1 hash of `79eee9f9b67d85d49bc1693f70b70efc6d8fbf27`.
+
+## Unbricking lock/Restoring firmware backup
+
+The follow procedure can be used to unbrick the MCU of the lock. It assumes you have made a backup of the locks firmware prior to bricking, and that the lock's JTAG interface is still function.
