@@ -21,7 +21,7 @@
 
 ##Firmware
 
-* [Released Version](firmware_versions)
+* [Released Versions](firmware_versions)
 
 ##Hardware
 
