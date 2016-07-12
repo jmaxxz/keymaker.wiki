@@ -17,4 +17,4 @@ Solder wires the the pads labeled in the above picture. While the pads are very 
 
 Baud 115200, 8 bit, no parity, 3.3v, idle high
 
-[<img src="images/August_UART_Sample.jpg" height="300" alt="August UART Sample">](images/August_UART_Sample.jpg)
+[<img src="images/August_UART_Sample.png" height="300" alt="August UART Sample">](images/August_UART_Sample.png)
