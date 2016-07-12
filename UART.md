@@ -1,5 +1,8 @@
 A UART interface is available on the AUG-SL01 smart lock running the factory firmware (788113bb). This interface provides useful debug output (no input). In particular this output provides excellent information about how the lock is interpreting commands it receives over BLE.
 
+### Example output
+[<img src="images/August_UART_Sample.png" height="300" alt="August UART Sample">](images/August_UART_Sample.png)
+
 ## What you will need
 
 * A soldering iron
@@ -16,5 +19,3 @@ Solder wires the the pads labeled in the above picture. While the pads are very 
 ## UART Settings
 
 Baud 115200, 8 bit, no parity, 3.3v, idle high
-
-[<img src="images/August_UART_Sample.png" height="300" alt="August UART Sample">](images/August_UART_Sample.png)
