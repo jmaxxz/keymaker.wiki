@@ -1,0 +1,11 @@
+The following are versions of firmware which have at some point in time been pushed to August locks. Many more versions of firmware are discoverable through the August update API. However, loading firmware which may have not been pushed to customer locks is risky as the quality of such firmware is unknown.
+
+## AUG-SL01 ST MCU
+* 788113bb-undefined
+* ????-1.0.75-1
+* 7aac73dd-1.0.80
+* 9140a5d3-1.0.176
+
+## AUG-SL01 TI BLE
+* 0.4.2
+* 1.1.18
