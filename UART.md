@@ -13,6 +13,8 @@ A UART interface is available on the AUG-SL01 smart lock running the factory fir
 
 Solder wires the the pads labeled in the above picture. While the pads are very small the fact that they are through hole will greatly aid in soldering. Do yourself a favor and label every wire shortly after soldering it with masking tape and a marker. While you are at it, you might want to consider soldering wires onto the [JTAG pads](JTAG).
 
-## UART settings
+## UART Settings
 
-Baud 115200, 8 bit, no parity
+Baud 115200, 8 bit, no parity, 3.3v, idle high
+
+[<img src="images/August_UART_Sample.jpg" height="300" alt="August UART Sample">](images/August_UART_Sample.jpg)
