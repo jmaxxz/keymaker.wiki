@@ -2,7 +2,7 @@ The following are versions of firmware which have at some point in time been pus
 
 ## AUG-SL01 ST MCU
 * 788113bb-undefined
-* ????-1.0.75
+* f98c98f9f-1.0.75
 * 7aac73dd-1.0.80
 * 9140a5d3-1.0.176
 
