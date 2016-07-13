@@ -10,3 +10,4 @@ https://api-production.august.com/locks/{lockid}/firmware/ti/{version}. The resu
 The API to update firmware is accessible not only to owners of the lock but any guest who has not been restricted in what times of day they are allowed to open the lock. Any person who has been granted vanilla guest access to a home with an August lock can easily gain irrevocable access via the firmware key.
 
 The screenshot below is of a firmware key extracted with this technique by a guest user.
+<img src="images/firmware_key_api.png">
