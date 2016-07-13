@@ -3,11 +3,11 @@ MiTM Proxy is an absolutely amazing tool for figuring out messing with any (mobi
 
 Below I've included a brief description of the three mitmproxy modes I find most useful and when/how to use them. The descriptions provided are no substitute for reading [mitmproxy's excellent documentation](http://docs.mitmproxy.org/en/stable/modes.html).
 
-## Reverse Proxy
+## [Reverse Proxy](http://docs.mitmproxy.org/en/stable/modes.html#reverse-proxy)
 This is mode should be used if a custom endpoint was specified in the August application.
 
-## Transparent Proxy
+## [Transparent Proxy](http://docs.mitmproxy.org/en/stable/modes.html#transparent-proxy)
 This mode should be used if the computer running MiTM proxy is in the network path the phone is using to communicate with the internet (i.e. if the computer is providing the network connection to the phone).
 
-## Normal proxy
+## [Normal Proxy](http://docs.mitmproxy.org/en/stable/modes.html#regular-proxy)
 This mode should be used in all other situations.
