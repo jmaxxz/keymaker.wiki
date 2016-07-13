@@ -1,0 +1,1 @@
+BLE (Bluetooth Low Energy) is a standard which allows devices to share 'small' amounts of information over short range. BLE is not compatible with traditional Bluetooth. This article will describe how August uses BLE in their ASL-001 lock.
