@@ -1,30 +1,30 @@
 ##API
 
-* [Postman Collection](postman_collection)
-* [External Services](external_services) 
+* [Postman Collection](postman-collection)
+* [External Services](external-services) 
 
 ###MTiM proxy
 
-* [Usage](mitm_usage)
-* [Stealth](mitm_stealth)
-* [Make Admin](mitm_make_admin)
-* [Loading Firmware](mitm_firmware)
+* [Usage](mitm-usage)
+* [Stealth](mitm-stealth)
+* [Make Admin](mitm-make_admin)
+* [Loading Firmware](mitm-firmware)
 
 ##iOS App
 
-* [Defeating Certificate Pinning](defeating_cert_pinning)
-* [Extracting Offline Key](extract_offline_key)
+* [Defeating Certificate Pinning](defeating-cert-pinning)
+* [Extracting Offline Key](extract-offline-key)
 
 ##Bluetooth
 
-* [BLE Session](BLE Session)
+* [BLE Session](BLE-Session)
 
 ##Firmware
 
-* [Released Versions](firmware_versions)
+* [Released Versions](firmware-versions)
 
 ##Hardware
 
-* [General](hardware_general)
+* [General](hardware-general)
 * [JTAG](jtag)
 * [UART](uart)
