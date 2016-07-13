@@ -24,19 +24,28 @@ With the wires attached connect your j-link debugger in the following way
 | 3.3v | VTref            |
 | RST  | nTRST            |
 | TDI  | TDI              |
-| TDO  | TDO              |
 | TMS  | TMS              |
 | TCK  | TCK              |
 | GND  | RTCK             |
+| TDO  | TDO              |
 | GND  | GND              |
 
-## Extracting firmware
+### Extracting firmware
 
-Directions go here
-
+1. After connecting your JTAG debugger open J-Flash.
+2. Select _Create project from template_.
+3. Select the _ST\STM32L152CC.jflash_ template.
+4. Click Start _J-Flash_.
+5. Save project to your home directory.
+6. Open _Options>Project Settings_.
+7. On the _Target Interface_ tab select _JTAG_.
+8. Set speed before and after init to 1000kHz.
+9. Select _Target>Connect_.
+10. Select _Target>Read back>Entire chip_.
+11. Save result as a _.bin_.
 
 At this point we have a complete copy of the MCUs flash memory. In order to have a copy of only the firmware I recommend truncating the file to the first 79968 bytes. If your lock had the factory firmware (version 788113bb) these first 79968 bytes will have a SHA1 hash of `79eee9f9b67d85d49bc1693f70b70efc6d8fbf27`.
 
-## Unbricking lock/Restoring firmware backup
+### Unbricking lock/Restoring firmware backup
 
 The follow procedure can be used to unbrick the MCU of the lock. It assumes you have made a backup of the locks firmware prior to bricking, and that the lock's JTAG interface is still function.
