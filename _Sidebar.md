@@ -13,7 +13,8 @@
 ##iOS App
 
 * [Defeating Certificate Pinning](defeating-cert-pinning)
-* [Extracting Offline Key](extract-offline-key)
+* [Extracting Firmware key](Extract-Firmware-Key)
+* [Extracting Offline Keys](Extract-Offline-Keys)
 
 ##Bluetooth
 * [BLE Overview](BLE)
