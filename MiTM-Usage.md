@@ -6,8 +6,40 @@ Below I've included a brief description of the three mitmproxy modes I find most
 ## [Reverse Proxy](http://docs.mitmproxy.org/en/stable/modes.html#reverse-proxy)
 This is mode should be used if a custom endpoint was specified in the August application.
 
+```bash
+mitmproxy -w $(date +%Y%m%d%H%M%S) \
+          --anticache \
+          -R https://production.august.com \
+          -p 1337 \
+          --setheader :~q:Host:production.august.com
+```
+
 ## [Transparent Proxy](http://docs.mitmproxy.org/en/stable/modes.html#transparent-proxy)
 This mode should be used if the computer running MiTM proxy is in the network path the phone is using to communicate with the internet (i.e. if the computer is providing the network connection to the phone).
 
-## [Normal Proxy](http://docs.mitmproxy.org/en/stable/modes.html#regular-proxy)
+```bash
+mitmproxy -w $(date +%Y%m%d%H%M%S) \
+          --anticache \
+          --transparent \
+          --ignore '(^(.+\.)?apple\.com:443$)\
+                   |(^(.+\.)?google\.com:443$)\
+                   |(^(.+\.)?icloud\.com:443)$\
+                   |(^(.+\.)?cydia\.com:443$)\
+                   |(^(.+\.)?mzstatic\.com:443$)\
+                   |(^(.+\.)?google-analytics\.com:443$)'
+```
+
+## [Normal HTTP(S) Proxy](http://docs.mitmproxy.org/en/stable/modes.html#regular-proxy)
 This mode should be used in all other situations.
+
+```bash
+mitmproxy -w $(date +%Y%m%d%H%M%S) \
+          --anticache \
+          -p 1337 \
+          --ignore '(^(.+\.)?apple\.com:443$)\
+                   |(^(.+\.)?google\.com:443$)\
+                   |(^(.+\.)?icloud\.com:443)$\
+                   |(^(.+\.)?cydia\.com:443$)\
+                   |(^(.+\.)?mzstatic\.com:443$)\
+                   |(^(.+\.)?google-analytics\.com:443$)'
+```
