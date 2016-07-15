@@ -1,5 +1,6 @@
 The follow steps can be used to bypass the certificate pinning used by the August Smart phone app without needing to jailbreak the device.
 
+## Using Hidden Application Mode
 1. Open settings
 2. Press and hold the application version number.
 3. Enter "DreadfulDow" in the prompt (case sensitive).
