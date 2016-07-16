@@ -14,7 +14,7 @@ JTAG is available on the AUG-SL01 smart lock. It is highly recommended prior to 
 Solder wires the the pads labeled in the above picture. While the pads are very small the fact that they are through hole will greatly aid in soldering. If your lock is not running factory firmware you can skip soldering to the TX pin. This pin is not used for JTAG and it is a [UART](UART) debug interface. Do yourself a favor and label every wire shortly after soldering it with masking tape and a marker.
 
 I recommend running removing the white plastic insert covering up the LED ring on the front of the lock and placing masking tape over the wires to limit stress on the solder joints.
-[<img src="images/August_JTAG_01.jpg" height="300" alt="August JTAG">](images/August_JTAG_01.jpg)
+[<img src="images/August_JTAG_01.jpeg" height="300" alt="August JTAG">](images/August_JTAG_01.jpeg)
 
 
 ## Connecting to debugger
