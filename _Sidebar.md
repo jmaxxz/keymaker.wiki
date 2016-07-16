@@ -7,7 +7,7 @@
 
 * [Usage](mitm-usage)
 * [Stealth](mitm-stealth)
-* [Make Admin](mitm-make_admin)
+* [Make Admin](mitm-make-admin)
 * [Loading Firmware](mitm-firmware)
 
 ##iOS App
