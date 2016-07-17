@@ -9,20 +9,20 @@
 
 
 ```
-+---------------+----------------------------------------------------+--------------------------------------+
-| Variable Name | Description                                        | Example value                        |
-+===============+====================================================+======================================+
-| installid     | A random value used by the APIs to determine       | 00000000-0000-0000-0000-000000000000 |
-|               | if this device is authorized to access this        |                                      |
-|               | user's account.                                    |                                      |
-+---------------+----------------------------------------------------+--------------------------------------+
-| KeaseApiKey   | An key which appears to be shared by all users     | 14445b6a2dba                         |
-|               | which provides API access. Use the provided        |                                      |
-|               | example value.                                     |                                      |
-+---------------+----------------------------------------------------+--------------------------------------+
-| ApiKey        | The current user's JWT token. (This token is       | aaaaaaaaaa.bbbbbbbbbbb.cccccccccccc  |
-|               | provided via the authentication apis, but one      |                                      |
-|               | should initialize this variable with a value to    |                                      |
-|               | make it easier to set later.)                      |                                      |
-+---------------+----------------------------------------------------+--------------------------------------+
++---------------+----------------------------------------------+--------------------------------------+
+| Variable Name | Description                                  | Example value                        |
++===============+==============================================+======================================+
+| installid     | A random value used by the APIs to determine | 00000000-0000-0000-0000-000000000000 |
+|               | if this device is authorized to access this  |                                      |
+|               | user's account.                              |                                      |
++---------------+----------------------------------------------+--------------------------------------+
+| KeaseApiKey   | An key which appears to be shared by all     | 14445b6a2dba                         |
+|               | users which provides API access. Use the     |                                      |
+|               | provided example value.                      |                                      |
++---------------+----------------------------------------------+--------------------------------------+
+| ApiKey        | The current user's JWT token. (This token is | aaaaaaaaaa.bbbbbbbbbbb.cccccccccccc  |
+|               | provided via the authentication apis, but    |                                      |
+|               | one should initialize this variable with a   |                                      |
+|               | value to make it easier to set late          |                                      |
++---------------+----------------------------------------------+--------------------------------------+
 ```
