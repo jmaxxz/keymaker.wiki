@@ -8,21 +8,22 @@
 3. Setup the following [environmental variables](https://www.getpostman.com/docs/environments).
 
 
-```
-+---------------+----------------------------------------------+--------------------------------------+
-| Variable Name | Description                                  | Example value                        |
-+===============+==============================================+======================================+
-| installid     | A random value used by the APIs to determine | 00000000-0000-0000-0000-000000000000 |
-|               | if this device is authorized to access this  |                                      |
-|               | user's account.                              |                                      |
-+---------------+----------------------------------------------+--------------------------------------+
-| KeaseApiKey   | An key which appears to be shared by all     | 14445b6a2dba                         |
-|               | users which provides API access. Use the     |                                      |
-|               | provided example value.                      |                                      |
-+---------------+----------------------------------------------+--------------------------------------+
-| ApiKey        | The current user's JWT token. (This token is | aaaaaaaaaa.bbbbbbbbbbb.cccccccccccc  |
-|               | provided via the authentication apis, but    |                                      |
-|               | one should initialize this variable with a   |                                      |
-|               | value to make it easier to set late          |                                      |
-+---------------+----------------------------------------------+--------------------------------------+
-```
+<table>
+<tr><th>Variable Name</th><th>Description</th><th>Example value</th></tr>
+
+<tr>
+<td>installid</td>
+<td>A random value used by the APIs to determine if this device is authorized to access this user's account.</td>
+<td>00000000-0000-0000-0000-000000000000</td>
+</tr>
+<tr>
+<td>KeaseApiKey</td>
+<td>An key which appears to be shared by all users which provides API access. Use the provided example value.</td>
+<td>14445b6a2dba</td>
+</tr>
+<tr>
+<td>ApiKey</td>
+<td>The current user's JWT token. (This token is provided via the authentication apis, but one should initialize this variable with a value to make it easier to set late</td>
+<td>aaaaaaaaaa.bbbbbbbbbbb.cccccccccccc</td>
+</tr>
+</table>
