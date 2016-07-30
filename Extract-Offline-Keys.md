@@ -2,7 +2,7 @@
 The follow steps can be used to bypass the certificate pinning used by the August smartphone app without needing to jailbreak the device.
 
 1. Download and install [iPhone Explorer](http://www.macblurayplayer.com/iphone-explorer-mac.htm).
-2. Connect iPhone to computer and run iPhone Explorer.
+2. Connect iPhone to computer and run iPhone Explorer. (On newer versions of iOS open a backup instead)
 3. Select _User Apps_.
 4. Search for and open _August_.
 5. Navigate to _Library/Preferences_.
