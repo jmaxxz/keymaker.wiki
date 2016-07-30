@@ -9,6 +9,8 @@ August send Google information about which functions inside the application are 
 
 ## [Urbanairship](https://www.urbanairship.com/)
 
+## [Cloudinary](http://cloudinary.com/)
+Used to store all photos you upload in the August application.
 
 ## [New Relic](https://newrelic.com/)
 August send New Relic information about which functions inside the application are being used and information on hardware utilization (cpu usage).
