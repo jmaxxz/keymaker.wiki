@@ -1,0 +1,21 @@
+# ASL-01
+## Chips
+| Manufacturer      | Chip      | Description                  |
+|-------------------|-----------|------------------------------|
+| Texas Instruments | [CC2541](http://www.ti.com/product/CC2541)| BLE and 8051 MCU |
+| ST | [STM32L152](http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32l1-series/stm32l151-152/stm32l152cc.html) | Arm cortex M3 MCU |
+| Texas Instruments | [DRV8833](http://www.ti.com/product/DRV8833)| Motor driver |
+
+August uses a accelerometer to sense the position of the deadbolt.
+
+# FCC documents
+
+| Product Name            | Code Name | Product | FCC ID   | 
+|-------------------------|-----------|---------|----------|
+| Smart Lock              | Luna      | ASL-01  | [2AB6UASL01](https://fccid.io/2AB6UASL01) |
+| Keypad                  | Mercury   | AK-R2   | [2AB6UAKR2](https://fccid.io/2AB6UAKR2) |
+| Doorbell                | Mars      | AB-R1   | [2AB6UABR1](https://fccid.io/2AB6UABR1) |
+| Connect                 | Venus     | AC-R1   | [2AB6UACR1](https://fccid.io/2AB6UACR1) |
+| Smart Lock With Homekit | Jupiter   | ASL-02  | [2AB6UASL2](https://fccid.io/2AB6UASL2) |
+
+*Thus far August has used [solar system objects](https://simple.wikipedia.org/wiki/Solar_System) as code names.* 
