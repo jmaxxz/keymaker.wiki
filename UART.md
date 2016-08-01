@@ -11,7 +11,7 @@ A UART interface is available on the AUG-SL01 smart lock running the factory fir
 * Marker
 * [3.3v FTDI usb to serial adapter](https://www.sparkfun.com/products/13746) (a [bus pirate](https://www.sparkfun.com/products/12942) can also be used)
 
-## Solder to JTAG Header
+## Solder to Uart Pads
 [<img src="images/August_UART.jpg" height="300" alt="August UART">](images/August_UART.jpg)
 
 Solder wires the the pads labeled in the above picture. While the pads are very small the fact that they are through hole will greatly aid in soldering. Do yourself a favor and label every wire shortly after soldering it with masking tape and a marker. While you are at it, you might want to consider soldering wires onto the [JTAG pads](JTAG).
