@@ -29,3 +29,4 @@
 * [General](hardware-general)
 * [JTAG](jtag)
 * [UART](uart)
+* [UART Connect](UART Connect)
