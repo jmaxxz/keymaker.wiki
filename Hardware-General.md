@@ -28,7 +28,7 @@ August uses a accelerometer to sense the position of the deadbolt.
 | Product Name            | Code Name | Product | FCC ID   | 
 |-------------------------|-----------|---------|----------|
 | Smart Lock              | Helios    | [ASL-01](https://www.amazon.com/dp/B00OHY14CS) | [2AB6UASL01](https://fccid.io/2AB6UASL01) |
-| Keypad                  | Mercury   | [AK-R2](https://www.amazon.com/dp/B015SLMR1U)   | [2AB6UAKR2](https://fccid.io/2AB6UAKR2) |
+| Keypad                  | Mercury   | [AK-R2](https://www.amazon.com/dp/B015SLMR1U)   | [2AB6UAKR1](https://fccid.io/2AB6UAKR1) |
 | Doorbell                | Mars      | [AB-R1](https://www.amazon.com/dp/B0168IXNLA) | [2AB6UABR1](https://fccid.io/2AB6UABR1) |
 | Connect                 | Venus     | [AC-R1](https://www.amazon.com/dp/B0168IXNFQ)   | [2AB6UACR1](https://fccid.io/2AB6UACR1) |
 | Smart Lock With Homekit | Jupiter   | [ASL-02](https://www.amazon.com/dp/B0168IXO3M)  | [2AB6UASL2](https://fccid.io/2AB6UASL2) |
