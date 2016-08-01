@@ -7,12 +7,12 @@ A UART interface is available on the AUG-SL01 smart lock running the factory fir
 
 * A soldering iron
 * [3.3v FTDI usb to serial adapter](https://www.sparkfun.com/products/13746) (a [bus pirate](https://www.sparkfun.com/products/12942) can also be used)
-* [Header](http://www.mouser.com/search/ProductDetail.aspx?R=0virtualkey0virtualkeyM50-3600542)
+* The correct [Header](http://www.mouser.com/search/ProductDetail.aspx?R=0virtualkey0virtualkeyM50-3600542)
 
 ## Solder to test pads
 [<img src="images/August_Connect_UART.jpg" height="300" alt="August UART Connect">](images/August_Connect_UART.jpg)
 
-Solder header the the pads as shown in the above picture. These pads are very small, and will require a delicate touch. Before and after soldering on the header test the continutity between all the pads, ensure you did not short any of the pads. **It is strongly recommended that you power the Connect board direcly with a bench power. Plugging the device into the wall while not encased is dangerous and should not be done.**
+Solder header the the pads as shown in the above picture. These pads are very small, and will require a delicate touch. Before and after soldering on the header test the continuity between all the pads, ensure you did not short any of the pads. **It is strongly recommended that you power the Connect board directly with a bench power. Plugging the device into the wall while not encased is dangerous and should not be done.**
 
 ## UART Settings
 
