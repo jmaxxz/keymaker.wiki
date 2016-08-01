@@ -13,6 +13,7 @@ August uses a accelerometer to sense the position of the deadbolt.
 | Manufacturer      | Chip      | Description                  |
 |-------------------|-----------|------------------------------|
 | Broadcom          | [BCM20706](https://www.broadcom.com/press/release.php?id=s912542)| BLE and Arm cortex M3 MCU |
+| ST                | Unknown   | MCU unknown type             |
 
 # FCC documents
 
