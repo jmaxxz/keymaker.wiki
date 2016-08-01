@@ -15,6 +15,14 @@ August uses a accelerometer to sense the position of the deadbolt.
 | Broadcom          | [BCM20706](https://www.broadcom.com/press/release.php?id=s912542)| BLE and Arm cortex M3 MCU |
 | ST                | Unknown   | MCU unknown type             |
 
+# AC-R1
+## Chips
+| Manufacturer      | Chip      | Description                  |
+|-------------------|-----------|------------------------------|
+| Marvell           | [88MC200](https://origin-www.marvell.com/microcontrollers/88MC200/)| Arm Cortex M3 MCU |
+| Marvell           | [88W8777](https://origin-www.marvell.com/wireless/88W8777/) | WiFi, BLE, FM module |
+| WeMo              | KSP20A0330100 | AC to 3.3v DC Power supply board.|
+
 # FCC documents
 
 | Product Name            | Code Name | Product | FCC ID   | 
