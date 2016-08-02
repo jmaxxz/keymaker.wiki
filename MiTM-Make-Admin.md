@@ -4,6 +4,5 @@ With regards to accessing the locks settings one of the easiest ways for guests 
 
 ```python
 def response(context, flow):
-	if "firmware/keypadcheck" in flow.request.path:
-		flow.response.content = flow.response.content.replace('"user"', '"superuser"')
+	flow.response.content = flow.response.content.replace('"user"', '"superuser"')
 ```
