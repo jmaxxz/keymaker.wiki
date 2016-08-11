@@ -50,7 +50,7 @@ At this point we have a complete copy of the MCUs flash memory. In order to have
 
 ### Unbricking lock/Restoring firmware backup
 
-The follow procedure can be used to unbrick the MCU of the lock. It assumes you have made a backup of the locks firmware prior to bricking, and that the lock's JTAG interface is still function.
+The follow procedure can be used to unbrick the MCU of the lock. It assumes you have made a backup of the locks firmware prior to bricking, and that the lock's JTAG interface is still functioning.
 
 1. After connecting your JTAG debugger open _J-Flash Lite_.
 2. Set the _Device_ to _ST STM32L152CC_.
