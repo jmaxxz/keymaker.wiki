@@ -22,7 +22,7 @@ sudo apt-get install -y nodejs
 sudo apt-get install -y bluetooth bluez libbluetooth-dev libudev-dev
 ```
 
-###Install this app
+###Install this project
 
 ```bash
 git clone https://github.com/jmaxxz/keymaker.git
