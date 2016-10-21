@@ -1,3 +1,2 @@
 This wiki attempts to describe how the August smart lock and supporting ecosystem works. This project started as a way to research the security of smart locks. That being said the information here is useful to anyone looking to integrate with the August smart lock, or anyone with an August lock who wishes to better understand how it works.
 
-If you are a novice looking to play with this project I can't recommend enough the [CHIP computer](https://getchip.com/pages/chip). It is a $9 single board computer that has WiFi and bluetooth low energy built in. If you go this route follow the [getting start with chip guide.](CHIP setup)
