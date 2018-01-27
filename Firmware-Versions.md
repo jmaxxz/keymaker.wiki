@@ -12,3 +12,7 @@ The following are versions of firmware which have at some point in time been pus
 * 0.4.2
 * 1.1.18
 * 1.1.20
+
+## Keypad
+* 2.8.0
+* 2.27.0
